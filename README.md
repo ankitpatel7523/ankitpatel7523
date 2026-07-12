@@ -62,22 +62,17 @@
 <table>
   <tr>
     <td width="50%">
-      <h4>📱 Code With Ankit — Android App</h4>
-      <p>Android application built using Android Studio. (Ismein app kis liye hai, use karke ek line description add karein.)</p>
-      <a href="https://github.com/ankitpatel7523/REPO_NAME">🔗 View Repo</a>
+      <h4>📱 Code With Ankit — Android App & Website</h4>
+      <p>An educational platform built with Android Studio and web technologies — includes features like notes, test series, timetable, admin panel and more.</p>
+      <a href="https://github.com/ankitpatel7523/CodewithAnkit-Btech">🔗 View Repo</a>
     </td>
-    <td width="50%">
-      <h4>🌐 Personal / Project Website</h4>
-      <p>A website built using web technologies. (Yahan bhi ek line description add karein ki website kis liye hai.)</p>
-      <a href="https://github.com/ankitpatel7523/REPO_NAME">🔗 View Repo</a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h4>📊 AI/ML Student Performance Prediction System</h4>
       <p>A Machine Learning based system that predicts student performance using internal assignment scores, attendance, and marks data.</p>
-      <a href="https://github.com/ankitpatel7523/REPO_NAME">🔗 View Repo</a>
+      <a href="https://github.com/ankitpatel7523/Student-Performance-Prediction-System">🔗 View Repo</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h4>🔧 Project 4</h4>
       <p>(Iska naam aur ek line description yahan add karein.)</p>
@@ -120,4 +115,7 @@
 
 ---
 
-<p align="center"><i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.</i></p>
+<p align="center"><i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.</i></p></p>
+
+---
+
